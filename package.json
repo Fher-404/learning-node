@@ -1,0 +1,10 @@
+{
+    "type": "module",
+    "version": "0.0.1",
+    "main": "index.js",
+    "dependencies": {
+        "ms": "2.1.3" 
+    }
+}
+
+
